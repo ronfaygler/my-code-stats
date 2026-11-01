@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
-  "cloc_version"       : "1.98",
-  "elapsed_seconds"    : 5.90931296348572,
-  "n_files"            : 10235,
-  "n_lines"            : 1299645,
-  "files_per_second"   : 1732.01183678089,
-  "lines_per_second"   : 219931.658389164,
+  "cloc_version"       : "2.06",
+  "elapsed_seconds"    : 7.33255290985107,
+  "n_files"            : 10264,
+  "n_lines"            : 1300486,
+  "files_per_second"   : 1399.78533072848,
+  "lines_per_second"   : 177357.874670476,
   "report_file"        : "../output/cloc-output.json"},
 "JavaScript" :{
   "nFiles": 8892,
@@ -13,10 +13,10 @@
   "comment": 143119,
   "code": 846215},
 "TypeScript" :{
-  "nFiles": 1091,
-  "blank": 10301,
-  "comment": 81242,
-  "code": 77793},
+  "nFiles": 1119,
+  "blank": 10310,
+  "comment": 81440,
+  "code": 78332},
 "JSX" :{
   "nFiles": 50,
   "blank": 471,
@@ -87,6 +87,11 @@
   "blank": 21,
   "comment": 45,
   "code": 97},
+"AppleScript" :{
+  "nFiles": 1,
+  "blank": 11,
+  "comment": 23,
+  "code": 61},
 "Bourne Again Shell" :{
   "nFiles": 2,
   "blank": 11,
@@ -113,7 +118,7 @@
   "comment": 1,
   "code": 20},
 "SUM": {
-  "blank": 130975,
-  "comment": 229240,
-  "code": 939430,
-  "nFiles": 10235} }
+  "blank": 130995,
+  "comment": 229461,
+  "code": 940030,
+  "nFiles": 10264} }
