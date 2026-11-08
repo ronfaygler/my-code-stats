@@ -7,7 +7,7 @@ Total lines of code across all my public GitHub repositories (excluding forks).
 [ LANGUAGES BREAKDOWN ]
 
 JavaScript   --> 846,215 lines
-TypeScript   --> 78,332 lines
+TypeScript   --> 80,513 lines
 JSX          --> 4,147 lines
 Java         --> 3,056 lines
 Python       --> 2,785 lines
@@ -15,7 +15,7 @@ Go           --> 247 lines
 PHP          --> 124 lines
 Others       --> 5,124 lines
 
-[ TOTAL LINES OF CODE: 940,030 ]
+[ TOTAL LINES OF CODE: 942,211 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
 
